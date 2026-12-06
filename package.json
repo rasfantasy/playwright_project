@@ -9,6 +9,7 @@
     "test:api": "playwright test --grep @api",
     "test:ui": "playwright test --ui",
     "test:docker": "node scripts/docker-run.js",
+    "test:demo-fail": "node scripts/demo-fail.js",
     "snapshots:update": "node scripts/docker-run.js --grep @visual --update-snapshots",
     "typecheck": "tsc --noEmit",
     "report": "playwright show-report",
