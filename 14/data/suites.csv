@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","573","@regression Проверка переключения темы в header","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
+"","590","@regression Проверка текста элементов навигации","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
+"","930","@api User Controller test API","chromium","2026-12-06","passed","2026-12-06","","tests/api/userAPI.spec.ts","",""
+"","668","@regression @visual Проверка темы страницы dark","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
+"","670","@smoke @regression Проверка отображения элементов","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
+"","596","@regression Проверка соответствия ссылок элементов навигации","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
+"","654","@regression @visual Проверка темы страницы light","chromium","2026-12-06","passed","2026-12-06","Тесты главной страницы","tests/e2e/mainPage.spec.ts","",""
